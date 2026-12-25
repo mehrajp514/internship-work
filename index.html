@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sweet Delights Bakery - freshly baked cakes, cupcakes and cookies.">
+  <title>Sweet Delights Bakery</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: Arial, sans-serif; color: #3b2922; background: #fff9f3; line-height: 1.6; }
+    header { background: #5a3025; color: white; padding: 18px 7%; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    .brand { font-size: 1.5rem; font-weight: 700; }
+    nav a { color: white; text-decoration: none; margin: 0 10px; }
+    nav a:hover { text-decoration: underline; }
+    .hero { padding: 65px 7%; display: grid; grid-template-columns: 1.1fr 0.9fr; align-items: center; gap: 30px; background: #f8e4d8; }
+    .hero h1 { font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.1; margin: 0 0 15px; }
+    .hero p { font-size: 1.1rem; }
+    .hero img { width: 100%; max-height: 340px; object-fit: cover; border-radius: 18px; }
+    .button { display: inline-block; background: #8b4935; color: white; padding: 11px 20px; border-radius: 8px; text-decoration: none; margin-top: 10px; }
+    section { padding: 45px 7%; }
+    section h2 { text-align: center; color: #7b3d2c; font-size: 2rem; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card { background: white; border: 1px solid #efd8ca; border-radius: 14px; overflow: hidden; padding-bottom: 15px; text-align: center; }
+    .card img { width: 100%; height: 190px; object-fit: cover; }
+    .card h3, .card p { margin: 10px 14px; }
+    .about { background: #fff0e6; text-align: center; }
+    .contact { text-align: center; }
+    footer { background: #3e241d; color: white; text-align: center; padding: 22px 7%; }
+    footer a { color: #ffd9c7; }
+    @media (max-width: 700px) {
+      header { justify-content: center; text-align: center; }
+      nav a { display: inline-block; margin: 5px 8px; }
+      .hero { grid-template-columns: 1fr; padding-top: 40px; }
+      .cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">🧁 Sweet Delights Bakery</div>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div>
+        <h1>Freshly Baked with Love</h1>
+        <p>Discover delicious cakes, cupcakes and cookies made fresh for life's sweetest moments.</p>
+        <a class="button" href="#menu">Explore Our Menu</a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1000&q=85" alt="A freshly decorated celebration cake">
+    </section>
+
+    <section id="menu">
+      <h2>Our Menu</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=800&q=80" alt="Frosted cupcakes">
+          <h3>Vanilla Cupcakes</h3><p>Soft cupcakes with creamy frosting.</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=80" alt="Freshly baked cookies">
+          <h3>Chocolate Cookies</h3><p>Golden cookies with chocolate chips.</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=80" alt="Chocolate brownies">
+          <h3>Chocolate Brownies</h3><p>Rich, fudgy treats for chocolate lovers.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h2>About Sweet Delights</h2>
+      <p>We are a neighbourhood bakery that believes every day deserves something sweet. Our treats are prepared with care and served with a smile.</p>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Contact Us</h2>
+      <p>Have a question or want to plan a celebration?</p>
+      <p>Email: <a href="mailto:hello@sweetdelights.example">hello@sweetdelights.example</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Sweet Delights Bakery. All rights reserved.</p>
+  </footer>
+</body>
+</html>
