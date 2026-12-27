@@ -1,94 +1,237 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Sweet Delights Bakery - freshly baked cakes, cupcakes and cookies.">
-  <title>Sweet Delights Bakery</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sweet Bakery offers freshly made cakes for birthdays, celebrations and everyday treats.">
+  <title>Sweet Bakery | Cakes &amp; Treats</title>
   <style>
+    :root {
+      color-scheme: light;
+      --brown: #4b281d;
+      --cream: #fff8ef;
+      --pink: #f9dfdf;
+      --gold: #f5c84c;
+      --ink: #35231d;
+      --white: #ffffff;
+    }
+
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; font-family: Arial, sans-serif; color: #3b2922; background: #fff9f3; line-height: 1.6; }
-    header { background: #5a3025; color: white; padding: 18px 7%; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
-    .brand { font-size: 1.5rem; font-weight: 700; }
-    nav a { color: white; text-decoration: none; margin: 0 10px; }
-    nav a:hover { text-decoration: underline; }
-    .hero { padding: 65px 7%; display: grid; grid-template-columns: 1.1fr 0.9fr; align-items: center; gap: 30px; background: #f8e4d8; }
-    .hero h1 { font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.1; margin: 0 0 15px; }
-    .hero p { font-size: 1.1rem; }
-    .hero img { width: 100%; max-height: 340px; object-fit: cover; border-radius: 18px; }
-    .button { display: inline-block; background: #8b4935; color: white; padding: 11px 20px; border-radius: 8px; text-decoration: none; margin-top: 10px; }
-    section { padding: 45px 7%; }
-    section h2 { text-align: center; color: #7b3d2c; font-size: 2rem; }
-    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-    .card { background: white; border: 1px solid #efd8ca; border-radius: 14px; overflow: hidden; padding-bottom: 15px; text-align: center; }
-    .card img { width: 100%; height: 190px; object-fit: cover; }
-    .card h3, .card p { margin: 10px 14px; }
-    .about { background: #fff0e6; text-align: center; }
-    .contact { text-align: center; }
-    footer { background: #3e241d; color: white; text-align: center; padding: 22px 7%; }
-    footer a { color: #ffd9c7; }
-    @media (max-width: 700px) {
-      header { justify-content: center; text-align: center; }
-      nav a { display: inline-block; margin: 5px 8px; }
-      .hero { grid-template-columns: 1fr; padding-top: 40px; }
-      .cards { grid-template-columns: 1fr; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: var(--ink);
+      background: var(--cream);
+    }
+
+    .site-header {
+      padding: 1rem 6%;
+      color: var(--white);
+      background: var(--brown);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .site-title {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.8rem;
+    }
+
+    .site-nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .site-nav a {
+      color: var(--white);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .site-nav a:hover,
+    .site-nav a:focus {
+      color: var(--gold);
+      text-decoration: underline;
+    }
+
+    .hero {
+      padding: 4rem 7%;
+      color: var(--white);
+      text-align: center;
+      background: linear-gradient(135deg, #6b3827, #a85d43);
+    }
+
+    .hero h2 {
+      margin-top: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+    }
+
+    .content-section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 3rem 6%;
+    }
+
+    .content-section h2 {
+      margin-top: 0;
+      color: var(--brown);
+      text-align: center;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 2rem;
+    }
+
+    .about {
+      max-width: 850px;
+      text-align: center;
+    }
+
+    .cake-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.2rem;
+      padding: 0;
+      list-style: none;
+    }
+
+    .cake-card {
+      padding: 1.2rem;
+      background: var(--white);
+      border: 1px solid #ead8ca;
+      border-radius: 12px;
+      box-shadow: 0 3px 12px rgb(75 40 29 / 8%);
+    }
+
+    .cake-card h3 {
+      margin: 0 0 0.4rem;
+      color: var(--brown);
+    }
+
+    .cake-price {
+      margin: 0 0 0.5rem;
+      color: #8a451f;
+      font-weight: 700;
+    }
+
+    .cake-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .contact {
+      background: var(--pink);
+      text-align: center;
+    }
+
+    .site-footer {
+      padding: 1.2rem;
+      color: var(--white);
+      background: var(--brown);
+      text-align: center;
+    }
+
+    .site-footer p { margin: 0; }
+
+    @media (max-width: 600px) {
+      .site-header { justify-content: center; text-align: center; }
+      .site-nav ul { justify-content: center; }
     }
   </style>
 </head>
 <body>
-  <header>
-    <div class="brand">🧁 Sweet Delights Bakery</div>
-    <nav aria-label="Main navigation">
-      <a href="#home">Home</a>
-      <a href="#menu">Menu</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+  <header class="site-header">
+    <h1 class="site-title">Sweet Bakery</h1>
+    <nav class="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#cakes">Our Cakes</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
     </nav>
   </header>
 
   <main>
-    <section class="hero" id="home">
-      <div>
-        <h1>Freshly Baked with Love</h1>
-        <p>Discover delicious cakes, cupcakes and cookies made fresh for life's sweetest moments.</p>
-        <a class="button" href="#menu">Explore Our Menu</a>
-      </div>
-      <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1000&q=85" alt="A freshly decorated celebration cake">
+    <section class="hero" id="home" aria-labelledby="welcome-heading">
+      <h2 id="welcome-heading">Freshly Baked, Made with Love</h2>
+      <p>Celebrate life's sweetest moments with our freshly prepared cakes, baked with care and quality ingredients.</p>
     </section>
 
-    <section id="menu">
-      <h2>Our Menu</h2>
-      <div class="cards">
-        <article class="card">
-          <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=800&q=80" alt="Frosted cupcakes">
-          <h3>Vanilla Cupcakes</h3><p>Soft cupcakes with creamy frosting.</p>
-        </article>
-        <article class="card">
-          <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=80" alt="Freshly baked cookies">
-          <h3>Chocolate Cookies</h3><p>Golden cookies with chocolate chips.</p>
-        </article>
-        <article class="card">
-          <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=80" alt="Chocolate brownies">
-          <h3>Chocolate Brownies</h3><p>Rich, fudgy treats for chocolate lovers.</p>
-        </article>
-      </div>
+    <section class="content-section about" id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Sweet Bakery</h2>
+      <p>Sweet Bakery is a neighbourhood bakery dedicated to making delicious cakes for birthdays, family gatherings and special celebrations. We prepare our treats in small batches, use carefully selected ingredients and believe every celebration deserves something sweet.</p>
     </section>
 
-    <section class="about" id="about">
-      <h2>About Sweet Delights</h2>
-      <p>We are a neighbourhood bakery that believes every day deserves something sweet. Our treats are prepared with care and served with a smile.</p>
+    <section class="content-section" id="cakes" aria-labelledby="cakes-heading">
+      <h2 id="cakes-heading">Our Cakes</h2>
+      <ul class="cake-list">
+        <li class="cake-card">
+          <h3>Classic Chocolate Cake</h3>
+          <p class="cake-price">₹650 / 500 g</p>
+          <p>Soft chocolate sponge layered with smooth chocolate ganache.</p>
+        </li>
+        <li class="cake-card">
+          <h3>Black Forest Cake</h3>
+          <p class="cake-price">₹700 / 500 g</p>
+          <p>Chocolate sponge with whipped cream, cherries and chocolate shavings.</p>
+        </li>
+        <li class="cake-card">
+          <h3>Vanilla Cream Cake</h3>
+          <p class="cake-price">₹550 / 500 g</p>
+          <p>Light vanilla sponge finished with silky vanilla cream.</p>
+        </li>
+        <li class="cake-card">
+          <h3>Red Velvet Cake</h3>
+          <p class="cake-price">₹800 / 500 g</p>
+          <p>Moist red velvet layers with a rich cream cheese-style frosting.</p>
+        </li>
+        <li class="cake-card">
+          <h3>Strawberry Cake</h3>
+          <p class="cake-price">₹750 / 500 g</p>
+          <p>Vanilla sponge filled with strawberry cream and fruit pieces.</p>
+        </li>
+        <li class="cake-card">
+          <h3>Butterscotch Cake</h3>
+          <p class="cake-price">₹700 / 500 g</p>
+          <p>Caramel-flavoured cream, crunchy praline and soft sponge.</p>
+        </li>
+        <li class="cake-card">
+          <h3>Blackcurrant Cake</h3>
+          <p class="cake-price">₹750 / 500 g</p>
+          <p>A creamy cake with tangy blackcurrant filling and a soft finish.</p>
+        </li>
+        <li class="cake-card">
+          <h3>Fresh Fruit Cake</h3>
+          <p class="cake-price">₹850 / 500 g</p>
+          <p>Vanilla cream cake topped with a colourful selection of fresh fruit.</p>
+        </li>
+      </ul>
     </section>
 
-    <section class="contact" id="contact">
-      <h2>Contact Us</h2>
-      <p>Have a question or want to plan a celebration?</p>
-      <p>Email: <a href="mailto:hello@sweetdelights.example">hello@sweetdelights.example</a></p>
+    <section class="content-section contact" id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Us</h2>
+      <p>For orders and enquiries, email <a href="mailto:hello@sweetbakery.example">hello@sweetbakery.example</a>.</p>
+      <p>Prices are sample menu prices and may vary by design and order size.</p>
     </section>
   </main>
 
-  <footer>
-    <p>© 2026 Sweet Delights Bakery. All rights reserved.</p>
+  <footer class="site-footer">
+    <p>&copy; 2026 Sweet Bakery. All rights reserved.</p>
   </footer>
 </body>
 </html>
