@@ -1,155 +1,105 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Sweet Bakery offers freshly made cakes for birthdays, celebrations and everyday treats.">
   <title>Sweet Bakery | Cakes &amp; Treats</title>
   <style>
-    :root {
-      color-scheme: light;
-      --brown: #4b281d;
-      --cream: #fff8ef;
-      --pink: #f9dfdf;
-      --gold: #f5c84c;
-      --ink: #35231d;
-      --white: #ffffff;
-    }
-
     * { box-sizing: border-box; }
-
     body {
       margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
+      font-family: Arial, sans-serif;
       line-height: 1.6;
-      color: var(--ink);
-      background: var(--cream);
+      color: #49352f;
+      background: #fffaf7;
     }
-
     .site-header {
-      padding: 1rem 6%;
-      color: var(--white);
-      background: var(--brown);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 1rem;
-    }
-
-    .site-title {
-      margin: 0;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.8rem;
-    }
-
-    .site-nav ul {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 1.2rem;
-      margin: 0;
-      padding: 0;
-      list-style: none;
-    }
-
-    .site-nav a {
-      color: var(--white);
-      font-weight: 700;
-      text-decoration: none;
-    }
-
-    .site-nav a:hover,
-    .site-nav a:focus {
-      color: var(--gold);
-      text-decoration: underline;
-    }
-
-    .hero {
-      padding: 4rem 7%;
-      color: var(--white);
+      padding: 22px 16px;
       text-align: center;
-      background: linear-gradient(135deg, #6b3827, #a85d43);
+      color: #fff;
+      background: #8b4b52;
     }
-
-    .hero h2 {
-      margin-top: 0;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(2rem, 5vw, 3.5rem);
+    .site-title { margin: 0; font-size: 2rem; }
+    .site-nav { margin-top: 10px; }
+    .site-nav a {
+      display: inline-block;
+      margin: 0 10px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
     }
-
-    .hero p {
-      max-width: 650px;
-      margin: 0 auto;
-      font-size: 1.1rem;
+    .hero {
+      padding: 48px 20px;
+      text-align: center;
+      background: #f7e2dc;
     }
-
+    .hero h2 { margin-top: 0; }
     .content-section {
       max-width: 1100px;
-      margin: 0 auto;
-      padding: 3rem 6%;
+      margin: auto;
+      padding: 32px 20px;
     }
-
-    .content-section h2 {
-      margin-top: 0;
-      color: var(--brown);
-      text-align: center;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 2rem;
-    }
-
-    .about {
-      max-width: 850px;
-      text-align: center;
-    }
-
+    .content-section h2 { text-align: center; color: #8b4b52; }
+    .about { text-align: center; }
     .cake-list {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 1.2rem;
-      padding: 0;
-      list-style: none;
+      gap: 20px;
     }
-
     .cake-card {
-      padding: 1.2rem;
-      background: var(--white);
-      border: 1px solid #ead8ca;
-      border-radius: 12px;
-      box-shadow: 0 3px 12px rgb(75 40 29 / 8%);
+      overflow: hidden;
+      border: 1px solid #ead5ce;
+      border-radius: 10px;
+      background: #fff;
+      box-shadow: 0 2px 7px rgba(0,0,0,.07);
     }
-
-    .cake-card h3 {
-      margin: 0 0 0.4rem;
-      color: var(--brown);
+    .cake-card img { display: block; width: 100%; height: 180px; object-fit: cover; }
+    .cake-card-content { padding: 16px; }
+    .cake-card h3 { margin-top: 0; color: #8b4b52; }
+    .cake-price { font-weight: bold; color: #a34f38; }
+    .contact { text-align: center; }
+    .contact-form {
+      max-width: 520px;
+      margin: 20px auto 0;
+      padding: 22px;
+      text-align: left;
+      border: 1px solid #ead5ce;
+      border-radius: 10px;
+      background: #fff;
     }
-
-    .cake-price {
-      margin: 0 0 0.5rem;
-      color: #8a451f;
-      font-weight: 700;
+    .form-group { margin-bottom: 15px; }
+    .form-group label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
     }
-
-    .cake-card p:last-child {
-      margin-bottom: 0;
+    .form-group input, .form-group select {
+      width: 100%;
+      padding: 11px;
+      border: 1px solid #cdb8b1;
+      border-radius: 5px;
+      font: inherit;
     }
-
-    .contact {
-      background: var(--pink);
-      text-align: center;
+    .contact-form button {
+      padding: 11px 20px;
+      border: 0;
+      border-radius: 5px;
+      color: #fff;
+      background: #8b4b52;
+      font: inherit;
+      cursor: pointer;
     }
-
+    .contact-form button:hover { background: #713b42; }
     .site-footer {
-      padding: 1.2rem;
-      color: var(--white);
-      background: var(--brown);
+      padding: 18px;
       text-align: center;
+      color: #fff;
+      background: #8b4b52;
     }
-
-    .site-footer p { margin: 0; }
-
     @media (max-width: 600px) {
-      .site-header { justify-content: center; text-align: center; }
-      .site-nav ul { justify-content: center; }
+      .site-nav a { margin: 4px 7px; }
+      .hero { padding: 35px 16px; }
     }
   </style>
 </head>
@@ -157,76 +107,142 @@
   <header class="site-header">
     <h1 class="site-title">Sweet Bakery</h1>
     <nav class="site-nav" aria-label="Main navigation">
-      <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#cakes">Our Cakes</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#cakes">Our Cakes</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
   <main>
-    <section class="hero" id="home" aria-labelledby="welcome-heading">
-      <h2 id="welcome-heading">Freshly Baked, Made with Love</h2>
-      <p>Celebrate life's sweetest moments with our freshly prepared cakes, baked with care and quality ingredients.</p>
+    <section class="hero" id="home">
+      <h2>Freshly Baked Happiness</h2>
+      <p>Delicious cakes made with love for your special moments.</p>
     </section>
 
-    <section class="content-section about" id="about" aria-labelledby="about-heading">
-      <h2 id="about-heading">About Sweet Bakery</h2>
-      <p>Sweet Bakery is a neighbourhood bakery dedicated to making delicious cakes for birthdays, family gatherings and special celebrations. We prepare our treats in small batches, use carefully selected ingredients and believe every celebration deserves something sweet.</p>
+    <section class="content-section about" id="about">
+      <h2>About Sweet Bakery</h2>
+      <p>Welcome to Sweet Bakery! We make fresh, delicious cakes using quality ingredients. Whether you are celebrating a birthday, an anniversary or simply enjoying a sweet treat, we have something special for you.</p>
     </section>
 
-    <section class="content-section" id="cakes" aria-labelledby="cakes-heading">
-      <h2 id="cakes-heading">Our Cakes</h2>
-      <ul class="cake-list">
-        <li class="cake-card">
-          <h3>Classic Chocolate Cake</h3>
-          <p class="cake-price">₹650 / 500 g</p>
-          <p>Soft chocolate sponge layered with smooth chocolate ganache.</p>
-        </li>
-        <li class="cake-card">
-          <h3>Black Forest Cake</h3>
-          <p class="cake-price">₹700 / 500 g</p>
-          <p>Chocolate sponge with whipped cream, cherries and chocolate shavings.</p>
-        </li>
-        <li class="cake-card">
-          <h3>Vanilla Cream Cake</h3>
-          <p class="cake-price">₹550 / 500 g</p>
-          <p>Light vanilla sponge finished with silky vanilla cream.</p>
-        </li>
-        <li class="cake-card">
-          <h3>Red Velvet Cake</h3>
-          <p class="cake-price">₹800 / 500 g</p>
-          <p>Moist red velvet layers with a rich cream cheese-style frosting.</p>
-        </li>
-        <li class="cake-card">
-          <h3>Strawberry Cake</h3>
-          <p class="cake-price">₹750 / 500 g</p>
-          <p>Vanilla sponge filled with strawberry cream and fruit pieces.</p>
-        </li>
-        <li class="cake-card">
-          <h3>Butterscotch Cake</h3>
-          <p class="cake-price">₹700 / 500 g</p>
-          <p>Caramel-flavoured cream, crunchy praline and soft sponge.</p>
-        </li>
-        <li class="cake-card">
-          <h3>Blackcurrant Cake</h3>
-          <p class="cake-price">₹750 / 500 g</p>
-          <p>A creamy cake with tangy blackcurrant filling and a soft finish.</p>
-        </li>
-        <li class="cake-card">
-          <h3>Fresh Fruit Cake</h3>
-          <p class="cake-price">₹850 / 500 g</p>
-          <p>Vanilla cream cake topped with a colourful selection of fresh fruit.</p>
-        </li>
-      </ul>
+    <section class="content-section" id="cakes">
+      <h2>Our Cakes</h2>
+<div class="cake-list">
+
+  <article class="cake-card">
+    <img src="https://images.unsplash.com/photo-1733590109173-6e50990a9e31"
+         alt="Chocolate layer cake decorated with chocolate frosting">
+    <div class="cake-card-content">
+      <h3>Classic Chocolate Cake</h3>
+      <p class="cake-price">₹650 / 500g</p>
+      <p>Soft chocolate sponge layered with smooth chocolate ganache.</p>
+    </div>
+  </article>
+
+  <article class="cake-card">
+    <img src="https://www.einfachkochen.de/sites/einfachkochen.de/files/styles/1946_1460/public/2021-06/schwarzwaelderkirschtorte_original_2.jpg?h=4521fff0&itok=S-WeTnla"
+     alt="Traditional Black Forest cake with chocolate sponge, whipped cream, cherries and chocolate shavings">
+    <div class="cake-card-content">
+      <h3>Black Forest Cake</h3>
+      <p class="cake-price">₹700 / 500g</p>
+      <p>Chocolate sponge with whipped cream, cherries and chocolate shavings.</p>
+    </div>
+  </article>
+
+  <article class="cake-card">
+    <img src="https://www.savoy-cake.com.au/cdn/shop/products/FreshCream_2_Q_2048x.jpg?v=1614769392"
+     alt="Vanilla sponge cake covered with white fresh cream frosting">
+    <div class="cake-card-content">
+      <h3>Vanilla Cream Cake</h3>
+      <p class="cake-price">₹550 / 500g</p>
+      <p>Light vanilla sponge finished with silky vanilla cream.</p>
+    </div>
+  </article>
+
+  <article class="cake-card">
+    <img src="https://live.staticflickr.com/1197/3168579581_b29176a3e0_o.jpg"
+     alt="Four-layer red velvet cake slice with cream cheese icing">
+    <div class="cake-card-content">
+      <h3>Red Velvet Cake</h3>
+      <p class="cake-price">₹800 / 500g</p>
+      <p>Moist red velvet layers with rich cream cheese-style frosting.</p>
+    </div>
+  </article>
+
+  <article class="cake-card">
+    <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&amp;fit=crop&amp;w=700&amp;q=80"
+     alt="Strawberry cake topped with fresh strawberries and cream">
+    <div class="cake-card-content">
+      <h3>Strawberry Cake</h3>
+      <p class="cake-price">₹750 / 500g</p>
+      <p>Vanilla sponge filled with strawberry cream and fruit pieces.</p>
+    </div>
+  </article>
+
+  <article class="cake-card">
+    <img src="https://shortcrust.in/cdn/shop/files/Butter_Scotch.jpg?v=1748590051&amp;width=1946"
+     alt="Butterscotch cake with caramel topping, cream and crunchy praline">
+    <div class="cake-card-content">
+      <h3>Butterscotch Cake</h3>
+      <p class="cake-price">₹700 / 500g</p>
+      <p>Caramel-flavoured cream, crunchy praline and soft sponge.</p>
+    </div>
+  </article>
+
+  <article class="cake-card">
+    <img src="https://doonmemories.com/cdn/shop/products/BLACKCURRANTCAKE3.png?v=1736850965&amp;width=1946"
+     alt="Blackcurrant cake with purple glaze, cream and blackcurrant berries">
+    <div class="cake-card-content">
+      <h3>Blackcurrant Cake</h3>
+      <p class="cake-price">₹750 / 500g</p>
+      <p>A creamy cake with tangy blackcurrant filling and a soft finish.</p>
+    </div>
+  </article>
+
+  <article class="cake-card">
+    <img src="https://assets.winni.in/product/primary/2022/10/75648.jpeg?dpr=1&amp;w=1000"
+     alt="Fresh fruit cake topped with strawberries, kiwi, grapes and other fresh fruits">
+    <div class="cake-card-content">
+      <h3>Fresh Fruit Cake</h3>
+      <p class="cake-price">₹850 / 500g</p>
+      <p>Vanilla cream cake topped with a colourful selection of fresh fruit.</p>
+    </div>
+  </article>
+
+</div>
+
     </section>
 
-    <section class="content-section contact" id="contact" aria-labelledby="contact-heading">
-      <h2 id="contact-heading">Contact Us</h2>
-      <p>For orders and enquiries, email <a href="mailto:hello@sweetbakery.example">hello@sweetbakery.example</a>.</p>
-      <p>Prices are sample menu prices and may vary by design and order size.</p>
+    <section class="content-section contact" id="contact">
+      <h2>Contact Us</h2>
+      <p>Email: <a href="mailto:sweetbakery@example.com">sweetbakery@example.com</a></p>
+      <p>Place your cake enquiry using the form below.</p>
+      <form class="contact-form" action="#" method="get">
+        <div class="form-group">
+          <label for="customer-name">Your Name</label>
+          <input type="text" id="customer-name" name="name" placeholder="Enter your name" autocomplete="name" required>
+        </div>
+        <div class="form-group">
+          <label for="customer-phone">Phone Number</label>
+          <input type="tel" id="customer-phone" name="phone" placeholder="Enter your phone number" autocomplete="tel" inputmode="tel" pattern="[0-9+\-\s]{10,15}" required>
+        </div>
+        <div class="form-group">
+          <label for="cake-wanted">Cake Wanted</label>
+          <select id="cake-wanted" name="cake" required>
+            <option value="">Select a cake</option>
+            <option>Classic Chocolate</option>
+            <option>Black Forest</option>
+            <option>Vanilla Cream</option>
+            <option>Red Velvet</option>
+            <option>Strawberry</option>
+            <option>Butterscotch</option>
+            <option>Blackcurrant</option>
+            <option>Fresh Fruit</option>
+          </select>
+        </div>
+        <button type="submit">Submit Enquiry</button>
+      </form>
+      <p><small>Note: Prices are sample prices and may change.</small></p>
     </section>
   </main>
 
