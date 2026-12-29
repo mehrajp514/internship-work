@@ -5,103 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Sweet Bakery offers freshly made cakes for birthdays, celebrations and everyday treats.">
   <title>Sweet Bakery | Cakes &amp; Treats</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      color: #49352f;
-      background: #fffaf7;
-    }
-    .site-header {
-      padding: 22px 16px;
-      text-align: center;
-      color: #fff;
-      background: #8b4b52;
-    }
-    .site-title { margin: 0; font-size: 2rem; }
-    .site-nav { margin-top: 10px; }
-    .site-nav a {
-      display: inline-block;
-      margin: 0 10px;
-      color: #fff;
-      text-decoration: none;
-      font-weight: bold;
-    }
-    .hero {
-      padding: 48px 20px;
-      text-align: center;
-      background: #f7e2dc;
-    }
-    .hero h2 { margin-top: 0; }
-    .content-section {
-      max-width: 1100px;
-      margin: auto;
-      padding: 32px 20px;
-    }
-    .content-section h2 { text-align: center; color: #8b4b52; }
-    .about { text-align: center; }
-    .cake-list {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
-    }
-    .cake-card {
-      overflow: hidden;
-      border: 1px solid #ead5ce;
-      border-radius: 10px;
-      background: #fff;
-      box-shadow: 0 2px 7px rgba(0,0,0,.07);
-    }
-    .cake-card img { display: block; width: 100%; height: 180px; object-fit: cover; }
-    .cake-card-content { padding: 16px; }
-    .cake-card h3 { margin-top: 0; color: #8b4b52; }
-    .cake-price { font-weight: bold; color: #a34f38; }
-    .contact { text-align: center; }
-    .contact-form {
-      max-width: 520px;
-      margin: 20px auto 0;
-      padding: 22px;
-      text-align: left;
-      border: 1px solid #ead5ce;
-      border-radius: 10px;
-      background: #fff;
-    }
-    .form-group { margin-bottom: 15px; }
-    .form-group label {
-      display: block;
-      margin-bottom: 6px;
-      font-weight: bold;
-    }
-    .form-group input, .form-group select {
-      width: 100%;
-      padding: 11px;
-      border: 1px solid #cdb8b1;
-      border-radius: 5px;
-      font: inherit;
-    }
-    .contact-form button {
-      padding: 11px 20px;
-      border: 0;
-      border-radius: 5px;
-      color: #fff;
-      background: #8b4b52;
-      font: inherit;
-      cursor: pointer;
-    }
-    .contact-form button:hover { background: #713b42; }
-    .site-footer {
-      padding: 18px;
-      text-align: center;
-      color: #fff;
-      background: #8b4b52;
-    }
-    @media (max-width: 600px) {
-      .site-nav a { margin: 4px 7px; }
-      .hero { padding: 35px 16px; }
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="site-header">
@@ -127,90 +31,40 @@
 
     <section class="content-section" id="cakes">
       <h2>Our Cakes</h2>
-<div class="cake-list">
-
-  <article class="cake-card">
-    <img src="https://images.unsplash.com/photo-1733590109173-6e50990a9e31"
-         alt="Chocolate layer cake decorated with chocolate frosting">
-    <div class="cake-card-content">
-      <h3>Classic Chocolate Cake</h3>
-      <p class="cake-price">₹650 / 500g</p>
-      <p>Soft chocolate sponge layered with smooth chocolate ganache.</p>
-    </div>
-  </article>
-
-  <article class="cake-card">
-    <img src="https://www.einfachkochen.de/sites/einfachkochen.de/files/styles/1946_1460/public/2021-06/schwarzwaelderkirschtorte_original_2.jpg?h=4521fff0&itok=S-WeTnla"
-     alt="Traditional Black Forest cake with chocolate sponge, whipped cream, cherries and chocolate shavings">
-    <div class="cake-card-content">
-      <h3>Black Forest Cake</h3>
-      <p class="cake-price">₹700 / 500g</p>
-      <p>Chocolate sponge with whipped cream, cherries and chocolate shavings.</p>
-    </div>
-  </article>
-
-  <article class="cake-card">
-    <img src="https://www.savoy-cake.com.au/cdn/shop/products/FreshCream_2_Q_2048x.jpg?v=1614769392"
-     alt="Vanilla sponge cake covered with white fresh cream frosting">
-    <div class="cake-card-content">
-      <h3>Vanilla Cream Cake</h3>
-      <p class="cake-price">₹550 / 500g</p>
-      <p>Light vanilla sponge finished with silky vanilla cream.</p>
-    </div>
-  </article>
-
-  <article class="cake-card">
-    <img src="https://live.staticflickr.com/1197/3168579581_b29176a3e0_o.jpg"
-     alt="Four-layer red velvet cake slice with cream cheese icing">
-    <div class="cake-card-content">
-      <h3>Red Velvet Cake</h3>
-      <p class="cake-price">₹800 / 500g</p>
-      <p>Moist red velvet layers with rich cream cheese-style frosting.</p>
-    </div>
-  </article>
-
-  <article class="cake-card">
-    <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&amp;fit=crop&amp;w=700&amp;q=80"
-     alt="Strawberry cake topped with fresh strawberries and cream">
-    <div class="cake-card-content">
-      <h3>Strawberry Cake</h3>
-      <p class="cake-price">₹750 / 500g</p>
-      <p>Vanilla sponge filled with strawberry cream and fruit pieces.</p>
-    </div>
-  </article>
-
-  <article class="cake-card">
-    <img src="https://shortcrust.in/cdn/shop/files/Butter_Scotch.jpg?v=1748590051&amp;width=1946"
-     alt="Butterscotch cake with caramel topping, cream and crunchy praline">
-    <div class="cake-card-content">
-      <h3>Butterscotch Cake</h3>
-      <p class="cake-price">₹700 / 500g</p>
-      <p>Caramel-flavoured cream, crunchy praline and soft sponge.</p>
-    </div>
-  </article>
-
-  <article class="cake-card">
-    <img src="https://doonmemories.com/cdn/shop/products/BLACKCURRANTCAKE3.png?v=1736850965&amp;width=1946"
-     alt="Blackcurrant cake with purple glaze, cream and blackcurrant berries">
-    <div class="cake-card-content">
-      <h3>Blackcurrant Cake</h3>
-      <p class="cake-price">₹750 / 500g</p>
-      <p>A creamy cake with tangy blackcurrant filling and a soft finish.</p>
-    </div>
-  </article>
-
-  <article class="cake-card">
-    <img src="https://assets.winni.in/product/primary/2022/10/75648.jpeg?dpr=1&amp;w=1000"
-     alt="Fresh fruit cake topped with strawberries, kiwi, grapes and other fresh fruits">
-    <div class="cake-card-content">
-      <h3>Fresh Fruit Cake</h3>
-      <p class="cake-price">₹850 / 500g</p>
-      <p>Vanilla cream cake topped with a colourful selection of fresh fruit.</p>
-    </div>
-  </article>
-
-</div>
-
+      <div class="cake-list">
+        <article class="cake-card">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Chocolate layer cake decorated with chocolate frosting" loading="lazy">
+          <div class="cake-card-content"><h3>Classic Chocolate</h3><p class="cake-price">₹650 / 500g</p><p>Rich chocolate cake with smooth chocolate cream.</p></div>
+        </article>
+        <article class="cake-card">
+          <img src="https://s.calendarr.com/upload/e9/34/national-black-forest-cake-day-f.jpg" alt="Black Forest cake layered with chocolate, cream and cherries" loading="lazy">
+          <div class="cake-card-content"><h3>Black Forest</h3><p class="cake-price">₹700 / 500g</p><p>Chocolate sponge layered with cream and cherries.</p></div>
+        </article>
+        <article class="cake-card">
+          <img src="https://images.unsplash.com/photo-1770377245252-eee99d2a4c74?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Vanilla cake covered with ivory vanilla cream frosting" loading="lazy">
+          <div class="cake-card-content"><h3>Vanilla Cream</h3><p class="cake-price">₹550 / 500g</p><p>Soft vanilla sponge covered with creamy frosting.</p></div>
+        </article>
+        <article class="cake-card">
+          <img src="https://images.unsplash.com/photo-1586788680434-30d324b2d46f?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Red velvet cake slice with white cream frosting" loading="lazy">
+          <div class="cake-card-content"><h3>Red Velvet</h3><p class="cake-price">₹800 / 500g</p><p>Moist red velvet cake with cream cheese-style frosting.</p></div>
+        </article>
+        <article class="cake-card">
+          <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Strawberry cake topped with fresh strawberries" loading="lazy">
+          <div class="cake-card-content"><h3>Strawberry</h3><p class="cake-price">₹750 / 500g</p><p>Light cake with strawberry flavour and fresh cream.</p></div>
+        </article>
+        <article class="cake-card">
+          <img src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto/FOOD_CATALOG/IMAGES/CMS/2025/9/11/013ce52e-fdd7-4540-a260-c1a33b2af708_9726cc3d-ecd5-473f-9e96-419ec8d3c174.jpeg" alt="Butterscotch cake with caramel drizzle and crunchy topping" loading="lazy">
+          <div class="cake-card-content"><h3>Butterscotch</h3><p class="cake-price">₹700 / 500g</p><p>A sweet and crunchy butterscotch-flavoured favourite.</p></div>
+        </article>
+        <article class="cake-card">
+          <img src="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/508fb098307757.5ed91eab77ad9.jpg" alt="Blackcurrant cake with deep purple frosting and berries" loading="lazy">
+          <div class="cake-card-content"><h3>Blackcurrant</h3><p class="cake-price">₹750 / 500g</p><p>A fruity cake with a delicious blackcurrant flavour.</p></div>
+        </article>
+        <article class="cake-card">
+          <img src="https://images.unsplash.com/photo-1776599318601-b6d7e45ac674?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Fresh fruit cake topped with strawberries, kiwi and berries" loading="lazy">
+          <div class="cake-card-content"><h3>Fresh Fruit</h3><p class="cake-price">₹850 / 500g</p><p>Fresh cream cake topped with seasonal fruits.</p></div>
+        </article>
+      </div>
     </section>
 
     <section class="content-section contact" id="contact">
