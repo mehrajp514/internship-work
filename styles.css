@@ -105,6 +105,12 @@ body {
   font-size: 2rem;
 }
 
+.section-intro {
+  max-width: 620px;
+  margin: -10px auto 26px;
+  text-align: center;
+}
+
 .about {
   max-width: 900px;
   text-align: center;
@@ -117,17 +123,17 @@ body {
   align-items: stretch;
 }
 
-/* Tablet: 2 columns */
+/* Tablet: 2 cards per row */
 @media screen and (min-width: 600px) {
   .cake-list {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
-/* Desktop: 4 columns */
+/* Desktop: 3 cards in one row */
 @media screen and (min-width: 1024px) {
   .cake-list {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 .cake-card {
@@ -149,7 +155,7 @@ body {
 .cake-card img {
   display: block;
   width: 100%;
-  height: 185px;
+  height: 210px;
   object-fit: cover;
 }
 
@@ -277,6 +283,10 @@ body {
 }
 
 @media (max-width: 600px) {
+  .cake-card img {
+    height: 200px;
+  }
+
   .site-header {
     padding: 20px 12px;
   }
